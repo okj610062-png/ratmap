@@ -1,0 +1,5 @@
+{
+  "name": "US Rat Map - 544k rodent complaints across 3 US cities",
+  "description": "Open-source interactive map consolidating municipal 311 rodent data from NYC (245k), Chicago (298k) and Cambridge (550): geolocated grid-cell bubbles on an interactive Leaflet map, city + date filters, per-city type breakdown with monthly sparklines, filtered CSV export, repeatable Python pipeline (data_pipeline.py) that pulls fresh records from the live Socrata APIs. Source: https://github.com/okj610062-png/ratmap - Live: https://okj610062-png.github.io/ratmap/",
+  "image": "https://okj610062-png.github.io/ratmap/screenshots/1-live-map.png"
+}
