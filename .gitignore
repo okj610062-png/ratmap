@@ -1,0 +1,4 @@
+data/combined.json
+data/combined.csv
+__pycache__/
+*.pyc
